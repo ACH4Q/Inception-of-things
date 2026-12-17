@@ -1,36 +1,34 @@
-        # Inception-of-things
+# Inception-of-things
 
-        K3s / GitOps inception-of-things lab
+K3s / K3d & CI/CD lab
 
-        **Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
-        **Program / context:** 1337 / 42-style curriculum  
-        **Default branch:** `main`
+**Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+**Context:** 1337 / ALX / personal lab work
 
-        ## Overview
+## Overview
 
-        This repository contains coursework and practice code published for learning and portfolio purposes. It is part of Achaq Mohammed Amine's public GitHub history covering software engineering, systems, and security-related projects.
+Inception-of-Things style lab around lightweight Kubernetes and CI/CD workflows.
 
 ## Highlights
 
-- Lightweight Kubernetes (K3s) lab workflow
-- GitOps-oriented deployment practice
-- Scripts for cluster bootstrap and app delivery
+- Coursework / lab code for learning and portfolio
+- Organized by exercise folders where applicable
 
-        ## Repository layout
+## Repository layout
 
-        - `p1/`
+- `.gitignore`
+- `README.md`
+- `p1`
 
 ## Build / run
 
-See source files and any Makefiles in project subfolders.
+See the nearest `Makefile`, scripts, or subject notes inside each folder.
 
-> Exact targets depend on each exercise folder. Prefer the nearest `Makefile` or subject PDF when available.
+## Notes
 
-        ## Notes
+- Prefer the subject PDF or local `Makefile` when instructions differ by folder.
+- Early commits may be student-era — this README is the current entry point.
 
-        - Some directories are standalone exercises; open the folder you care about first.
-        - Commit history may include early student work — the README is the current professional entry point.
+## License
 
-        ## License
-
-        Educational / portfolio use unless a LICENSE file is present in the repository.
+Educational / portfolio use unless a `LICENSE` file is present.
